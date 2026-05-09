@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Chat App Offline</title>
+    <meta name="theme-color" content="#0f172a" />
+    <style>
+      :root {
+        color-scheme: light;
+        --background: #f1f5f9;
+        --panel: #ffffff;
+        --foreground: #0f172a;
+        --muted: #64748b;
+        --accent: #2563eb;
+        --border: #cbd5e1;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        background: var(--background);
+        color: var(--foreground);
+      }
+
+      main {
+        width: min(100%, 440px);
+        padding: 32px 28px;
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        background: var(--panel);
+        box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+      }
+
+      .badge {
+        width: 52px;
+        height: 52px;
+        border-radius: 16px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 18px;
+        background: var(--accent);
+        color: #ffffff;
+        font-size: 24px;
+        font-weight: 700;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 1.7rem;
+      }
+
+      p {
+        margin: 0;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="badge">AI</div>
+      <h1>You are offline</h1>
+      <p>
+        AI Chat App cannot reach the internet right now. Reconnect to continue
+        chatting, then reopen the app or refresh this screen.
+      </p>
+    </main>
+  </body>
+</html>
