@@ -1,4 +1,7 @@
+<<<<<<<<< Temporary merge branch 1
 node_modules/
+dist/
+=========
 /node_modules
 /.pnp
 .pnp.*
@@ -48,3 +51,7 @@ next-env.d.ts
 
 /next-migration-temp/
 /eslint.config.js.bak
+
+/prisma/*.db
+/prisma/*.db-journal
+/src/generated/prisma

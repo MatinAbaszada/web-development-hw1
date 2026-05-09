@@ -77,8 +77,8 @@ export async function streamCompletion({ messages, model, onChunk }) {
       if (errorJson?.error?.message) {
         errorMessage = errorJson.error.message;
       }
-    } catch {
-      // Keep the default error message if the response is not JSON.
+    } catch (err) {
+      console.error("Error parsing error response:", err);
     }
 
     throw new Error(errorMessage);

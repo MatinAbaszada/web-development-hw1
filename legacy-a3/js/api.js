@@ -10,12 +10,12 @@ export async function streamCompletion(messages, model, onChunk) {
   const response = await fetch(
     "https://openrouter.ai/api/v1/chat/completions",
     {
-    method: "POST",
+      method: "POST",
       headers: {
-      Authorization: `Bearer ${OPENROUTER_API_KEY}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify(requestBody),
+        Authorization: `Bearer ${OPENROUTER_API_KEY}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(requestBody),
     }
   );
 
@@ -27,8 +27,8 @@ export async function streamCompletion(messages, model, onChunk) {
       if (errorJson && errorJson.error && errorJson.error.message) {
         message = errorJson.error.message;
       }
-    } catch {
-      // keep default message if parsing fails
+    } catch (err) {
+      console.error("Error parsing error response:", err);
     }
 
     throw new Error(message);
@@ -77,8 +77,8 @@ export async function streamCompletion(messages, model, onChunk) {
           fullText += text;
           onChunk(text);
         }
-      } catch {
-        // skip malformed line
+      } catch (err) {
+        console.error("Error parsing JSON chunk:", err);
       }
     }
   }
