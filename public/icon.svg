@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title>AI Chat App Icon</title>
+  <rect width="256" height="256" rx="56" fill="#0f172a" />
+  <path
+    d="M64 78c0-7.732 6.268-14 14-14h100c7.732 0 14 6.268 14 14v66c0 7.732-6.268 14-14 14h-50.164L96 188.606V158H78c-7.732 0-14-6.268-14-14V78Z"
+    fill="#2563eb"
+  />
+  <path
+    d="M110.912 132h-13.44l24.192-52h12.672l24.256 52h-13.76l-4.48-10.432h-24.96L110.912 132Zm17.024-39.552-7.808 18.304h15.616l-7.808-18.304Zm38.631 39.552V80h12.416v52h-12.416Z"
+    fill="#ffffff"
+  />
+</svg>
